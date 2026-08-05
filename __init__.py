@@ -1,10 +1,9 @@
 import logging
+from .const import DOMAIN
 from datetime import datetime, timedelta
-
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.event import async_track_time_interval
 
-DOMAIN = "ha_jellyfin_airdate_calendar"
 _LOGGER = logging.getLogger(__name__)
 
 def _run_every_10_seconds(now: datetime) -> None:

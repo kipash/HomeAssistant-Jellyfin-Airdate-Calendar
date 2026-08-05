@@ -1,8 +1,11 @@
 {
   "domain": "ha_jellyfin_airdate_calendar",
   "name": "HomeAssistant Jellyfin Airdate Calendar",
-  "version": "0.1.0",
+  "version": "0.0.1",
+  "config_flow": true,
+  "requirements": [],
   "documentation": "https://github.com/kipash/HomeAssistant-Jellyfin-Airdate-Calendar",
   "issue_tracker": "https://github.com/kipash/HomeAssistant-Jellyfin-Airdate-Calendar/issues",
-  "codeowners": []
+  "codeowners": [],
+  "iot_class": "local_polling"
 }

@@ -1,0 +1,15 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Jellyfin",
+        "description": "Enter your Jellyfin connection details.",
+        "data": {
+          "jellyfin_url": "Jellyfin URL",
+          "username": "Username",
+          "password": "Password"
+        }
+      }
+    }
+  }
+}
