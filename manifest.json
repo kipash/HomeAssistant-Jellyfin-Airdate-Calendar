@@ -1,6 +1,6 @@
 {
-  "domain": "ha_jellyfin_airdate_calendar",
-  "name": "HA Jellyfin Airdate Calendar",
+  "domain": "HomeAssistant-Jellyfin-Airdate-Calendar",
+  "name": "HomeAssistant Jellyfin Airdate Calendar",
   "version": "0.1.0",
   "documentation": "https://github.com/kipash/HomeAssistant-Jellyfin-Airdate-Calendar",
   "issue_tracker": "https://github.com/kipash/HomeAssistant-Jellyfin-Airdate-Calendar/issues",
