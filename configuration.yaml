@@ -1,4 +1,4 @@
 logger:
   default: warning
   logs:
-    custom_components.your_integration: info
+    custom_components.ha_jellyfin_airdate_calendar: debug
