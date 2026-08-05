@@ -7,5 +7,5 @@ _LOGGER = logging.getLogger(__name__)
 
 
 async def async_setup(hass: HomeAssistant, config: dict) -> bool:
-    _LOGGER.info("Setting up %s", DOMAIN)
+    _LOGGER.error("Setting up %s", DOMAIN)
     return True
