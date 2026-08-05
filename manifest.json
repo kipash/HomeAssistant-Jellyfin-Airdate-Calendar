@@ -1,5 +1,5 @@
 {
-  "domain": "ha-jellyfin-airdate-calendar",
+  "domain": "ha_jellyfin_airdate_calendar",
   "name": "HomeAssistant Jellyfin Airdate Calendar",
   "version": "0.1.0",
   "documentation": "https://github.com/kipash/HomeAssistant-Jellyfin-Airdate-Calendar",
