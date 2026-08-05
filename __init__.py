@@ -2,7 +2,7 @@ import logging
 
 from homeassistant.core import HomeAssistant
 
-DOMAIN = "HomeAssistant-Jellyfin-Airdate-Calendar"
+DOMAIN = "ha-jellyfin-airdate-calendar"
 _LOGGER = logging.getLogger(__name__)
 
 
